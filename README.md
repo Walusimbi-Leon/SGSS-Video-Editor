@@ -6,8 +6,8 @@
 
 ### Fast, lossless video and audio editing powered by FFmpeg.
 
-<a href="https://github.com/English-Hub1/SGSS-Video-Editor/releases/latest">
-  <img alt="Latest Release" src="https://img.shields.io/github/v/release/English-Hub1/SGSS-Video-Editor?label=Release&color=brightgreen&style=for-the-badge">
+<a href="https://github.com/Walusimbi-Leon/SGSS-Video-Editor/releases/latest">
+  <img alt="Latest Release" src="https://img.shields.io/github/v/release/Walusimbi-Leon/SGSS-Video-Editor?label=Release&color=brightgreen&style=for-the-badge">
 </a>
 <a href="LICENSE">
   <img alt="License: GPL v2" src="https://img.shields.io/badge/License-GPLv2-blue.svg?style=for-the-badge">
@@ -33,7 +33,7 @@ Releases are built automatically for Windows x64 via GitHub Actions:
 
 **Actions → Build SGSS Video Editor EXE and Publish Release → Run workflow**
 
-The workflow downloads FFmpeg/FFprobe, generates the multi-size `.ico` icon set from `src/renderer/src/sgss-icon.png`, compiles the Electron application, packages the NSIS `.exe` installer with a unique app/installer ID (`org.sgss.videoeditor`), and publishes it to [GitHub Releases](https://github.com/English-Hub1/SGSS-Video-Editor/releases).
+The workflow downloads FFmpeg/FFprobe, generates the multi-size `.ico` icon set from `src/renderer/src/sgss-icon.png`, compiles the Electron application, packages the NSIS `.exe` installer with a unique app/installer ID (`org.sgss.videoeditor`), and publishes it to [GitHub Releases](https://github.com/Walusimbi-Leon/SGSS-Video-Editor/releases).
 
 ## Support & Connect
 
